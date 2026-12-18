@@ -1,5 +1,5 @@
 {% set name = "aiohttp-client-cache" %}
-{% set version = "0.15.1" %}
+{% set version = "0.15.2" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/aiohttp_client_cache-{{ version }}.tar.gz
-  sha256: ae035722d3a2977c40581ca359b688e97503363fa3a9a7a67e98122b39e4c20a
+  sha256: a4fa8ee039989e660840caca1ca20dc5daa2a9fee1f89a744d07ad2b4c7a9ae3
 
 build:
   script: python -m pip install . -vv
